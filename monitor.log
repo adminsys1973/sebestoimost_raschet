@@ -1,0 +1,424 @@
+2025-09-18 09:21:40,801 - INFO - Мониторинг директории: watch
+2025-09-18 09:21:40,801 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 09:21:40,834 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 09:22:17,770 - INFO - Обнаружен новый PDF: watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:22:19,771 - WARNING - Недостаточно файлов для сравнения (нужно как минимум 2).
+2025-09-18 09:22:23,455 - INFO - Обнаружен новый PDF: watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:22:25,458 - INFO - Сравнение файлов: NEW_Калькуляцияпродукции(подробно).pdf vs OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['2,4 ohm 1206 5% 0.250W SMD rezistors, RC1206JR-072R4L', '1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['balasts HF-M red 109 SH TL/PL-S 230-240V elektroniskā drosele TL/PL-S', '1,000', 'gab', '7,71', '7,71']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['Battery CR2032B lithium button cell (d.20xh.3.2mm 3V 230mAh 3g.)', '1,000', 'gab', '0,19', '0,19']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['blīvskrūve, skew ring for G5/T5 Vossloh-Schwabe, Ražotāja nr.: 529836', '2,000', 'gab', '1,17', '2,34']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['BT50-001 sild.elements 350x350x2mm 230/115V 80W silikona', '3,000', 'gab', '24,02', '72,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['BT50-002 sild.elements 350x398x2mm 230/115Vac 80W silikona', '3,000', 'gab', '27,77', '83,31']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['BTH spiestā plate', '4,000', 'gab', '1,61', '6,44']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,047 - WARNING - Не удалось распарсить строку таблицы: ['C1350AB01 slēdzis (2xE/A 250V 16A sw/sw I/O) / C1350ABAAB', '1,000', 'gab', '2,44', '2,44']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['CO2 sensers/indikators ICB, non-dispersive infrared (NDIR),carbon dioxide (CO2),', 'L5,1 x W5,71 x,0 H010,', '4g acb', '70,00', '70,00']. Ошибка: could not convert string to float: '4g acb'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ["display LCD 5 inch 480x272 TFT module OPTL Touch Screen for MP4,GPS,5''Resi", 'stive,no con1n,e0c0t0(', 'agr apban,b', 'ez kon)16,51', '16,51']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['distancers M2.5 x L11.0mm SW5 L in.9.0mm/ex.8.0mm polyamide melns', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['distancers M3,2mm/ex.6.0mm x L15.0mm polyamide melns', '2,000', 'gab', '0,06', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['distancers M5 d=15mm h=1,2mm, plastik polyamide BN1075 Din 9021,Bossard', '10,000', 'gab', '0,02', '0,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['drošinatājs 3,15A stikla 5x20mm 250V medium time-lag, FSM03', '2,000', 'gab', '0,09', '0,18']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['DS18B20+ programmējamas chip digitāla thermometer', '8,000', 'gab', '1,05', '8,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['FC-10 ligzda 2,54mm 2x5 kont.plakan.kabelim, 61201023021 Würth Elektronik', '2,000', 'gab', '0,10', '0,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['ferrite 7427210 WE-flat, L8mm W33,5 H6,5', '2,000', 'gab', '0,69', '1,38']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['filtrs 2200/02 , 0,027um suction, 8mm HB, PTFE 0.027 um fitration ability', '2,000', 'gab', '2,05', '4,10']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ["fitting FTLLB230-6005, KH45500-34; straight UNF1/4''-28, 4550834", '2,000', 'gab', '0,28', '0,56']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,048 - WARNING - Не удалось распарсить строку таблицы: ['fitting;nut NN-1428, plastm.uzgrieznis 1/4-28 UNF melns nylon, NN-1428-BN, 25/ie', 'p,ILNP-14282-,0V0-W0', 'Ngab', '0,18', '0,36']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['fitting;straight, Luer Male - Lock to 200 Series Barb 4,8mm (3/16") ID, PP, Natural,', 'MTLL250-6020,050 0', 'gab', '0,39', '0,78']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 11.0x2.0mm NBR EU', '1,000', 'gab', '0,13', '0,13']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 6.0x2.0mm NBR EU', '2,000', 'gab', '0,13', '0,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['HYT 221 sensor humidity digital W/ Filter', '2,000', 'gab', '31,65', '63,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['kāja d.30mmxH18mm rubber; PSU20i, LMC-3000, feet with washer min.pas.5000g', 'ab 4,000', 'gab', '0,20', '0,80']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['Klemme 2,5 qmm/poliamid Kleinhuis (T100-30 C) /SH(80C)', '1,000', 'gab', '1,68', '1,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2211S-10G Board-To-Board connector,Vertical,10 Contacts,Header,2.5', '4mm,Throug1H,0o0le0', 'gab', '0,04', '0,04']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,049 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2213S-12G Board-To-Board,vertical,12 contacts,header2.54 mm,Throu', 'gHole 1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['magnēts NdFeB d.15x5(+/-0,1)mm, N50', '2,000', 'gab', '0,65', '1,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['magnēts Neodym 35 d. 5x5mm, ražotāja artikula Nr.NA35-2-005-3', '1,000', 'gab', '0,26', '0,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['paplāksne sp.15 M16 A2 ar gumiju / 6.7*16 A2; RS-60 (MRS60-46 R4)', '3,000', 'gab', '0,04', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['patrons G5 push-fit IP67 Vossloh, Ražotāja nr.: 534073', '2,000', 'gab', '1,53', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['PF0030/63 tīkla konnektors C14 (E) x 2 drošinatāja līdz 10A', '1,000', 'gab', '6,54', '6,54']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['power supply ECL25US12-S,AC/DC Enclosed (PSU), ITE, 1 Outputs, 25 W, 12 V,', '2.1 A /baroša1n,0a0s0 a', 'vgoatbs', '46,00', '46,00']. Ошибка: could not convert string to float: 'vgoatbs'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['profils silikona SBT-001 , VGP40HST, black, shore 40', '3,200', 'm', '3,73', '11,94']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt access port uzlīmes', '1,000', 'gab', '1,28', '1,28']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,050 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt Biosan R3 plastikāta uzlīmes', '1,000', 'gab', '9,39', '9,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt filtra uzlīme', '1,000', 'gab', '0,90', '0,90']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['SBTH spiestā plate', '1,000', 'gab', '0,65', '0,65']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['SF38 augsta ātruma diode 600V 3А 35ns DO27', '1,000', 'gab', '0,09', '0,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['spuldze TUV 6W G5 UV-C special baktericīda Philips, ražotāja nr. 928000704013', '1,000', 'gab', '3,68', '3,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['starplika silikona IP67 VS (Foot gasket )Vossloh-Schwabe, Ražotāja nr.: 504078', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.3,0 x ext.6 mm ; 25m (caurule)', '0,600', 'm', '1,72', '1,03']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.5,0 x ext.8,0 mm', '0,400', 'm', '2,40', '0,96']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:22:26,051 - WARNING - Не удалось распарсить строку таблицы: ["štuceris 1/4a-6mm A107/5 (M1/4''x 6mm) (egle gotovaja det.->Nikiforovu)", '1,000', 'gab', '0,77', '0,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,052 - WARNING - Не удалось распарсить строку таблицы: ['TST 100/004/1, 230V 2*12V-2*4,16A transformators z ter.130C Indel', '1,000', 'gab', '25,68', '25,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,052 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.14mm² pelēks ferrule 26 AWG L 6/10mm, paka = 100 gab.art.459', '706, 96606561-,50 00', 'gab', '0,06', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,052 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.50mm² balts ferrule 20AWG L 6/12mm, art.966067-1', '30,000', 'gab', '0,08', '2,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,052 - WARNING - Не удалось распарсить строку таблицы: ['vadu turētājs M12DB. gland. IP68 melns. AG12-5(M12x1.5mm, raž.Haupa: 250080', '/250120) 3,000', 'gab', '0,21', '0,63']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,052 - WARNING - Не удалось распарсить строку таблицы: ['ventilators GF60151B9-1E00U-AE9 / MC001611, Axial Fan, 12 V, DC, 60 mm, 15 m', 'm, 10.6 cu.2ft,/0m0i0n', ',g 1a8b.02', 'm³/h, M1U7L,T5I8C', 'OMP 35,16']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:22:26,052 - WARNING - Не удалось распарсить строку таблицы: ['VM800C43A-N modulis EVAL FT800 withou 4,3 LCD development kit (plat.bez disp', 'leja) 1,000', 'gab', '27,11', '27,11']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,053 - WARNING - Не удалось распарсить строку таблицы: ['VX210DZ1JAXB procesvarsts 2 port', '1,000', 'gab', '19,97', '19,97']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:26,053 - WARNING - Не удалось распарсить строку таблицы: ['BR-067 R2 Uzgalis AiSi, Исходная деталь (производство Биосан)', '2,000', 'gab', '2,57', '5,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-093 Uzgrieznis, Исходная деталь (производство Биосан)', '1,000', 'gab', '2,45', '2,45']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-099 Uzgrieznis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,99', '0,99']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-10-00 KR R3 durvis, Изготавливаемая поставщиком_1', '1,000', 'gab', '55,24', '55,24']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-101 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,41', '8,41']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-01 Siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,41', '8,41']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-02 Kreisais sāna siltumizolators, Исходная деталь (производство Биоса', 'н) 1,000', 'gab', '8,46', '8,46']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-01 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,66', '1,32']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-02 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,87', '1,74']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,276 - WARNING - Не удалось распарсить строку таблицы: ['SBT-104 R1 Uzgalis, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,77', '1,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,277 - WARNING - Не удалось распарсить строку таблицы: ['SBT-108 Leņķis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,65', '0,65']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,277 - WARNING - Не удалось распарсить строку таблицы: ['SBT-109 R1 Apakšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '7,21', '7,21']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,277 - WARNING - Не удалось распарсить строку таблицы: ['SBT-11-00 KR R2 Sildplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '7,98', '7,98']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,277 - WARNING - Не удалось распарсить строку таблицы: ['SBT-110 R1 Aimugures siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '5,03', '5,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,277 - WARNING - Не удалось распарсить строку таблицы: ['SBT-111 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '6,03', '6,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,281 - WARNING - Не удалось распарсить строку таблицы: ['SBT-112 R1 Paplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,13', '1,13']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,281 - WARNING - Не удалось распарсить строку таблицы: ['SBT-113 Paplāksne rokturam, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,16', '0,16']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,281 - WARNING - Не удалось распарсить строку таблицы: ['SBT-114 Izolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,59', '1,18']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,281 - WARNING - Не удалось распарсить строку таблицы: ['SBT-115 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,01', '1,01']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['SBT-116 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,39', '0,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['SBT-117 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,49', '0,49']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['SBT-12-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '11,26', '11,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['SBT-13-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '8,14', '8,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['SBT-14-00 KR Pamatne - pārklāta RAL9005s, Покрашенная деталь RAL9005s', '1,000', 'gab', '12,09', '12,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['SBT-211 vanna , Доработанная деталь (производство Биосан)', '1,000', 'gab', '31,33', '31,33']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['WS-07-003-01 Plāksne , Исходная деталь (производство Биосан)', '6,000', 'gab', '0,91', '5,46']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Iekārtas montāža V.1', '1,000', 'gab', '185,14', '185,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['S-BT mitruma dēvēja montāža', '1,000', 'gab', '10,58', '10,58']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,282 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Vadu komplekts', '1,000', 'gab', '60,83', '60,83']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,949 - WARNING - Не удалось распарсить строку таблицы: ['2,4 ohm 1206 5% 0.250W SMD rezistors, RC1206JR-072R4L', '1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,949 - WARNING - Не удалось распарсить строку таблицы: ['balasts HF-M red 109 SH TL/PL-S 230-240V elektroniskā drosele TL/PL-S', '1,000', 'gab', '7,71', '7,71']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,949 - WARNING - Не удалось распарсить строку таблицы: ['Battery CR2032B lithium button cell (d.20xh.3.2mm 3V 230mAh 3g.)', '1,000', 'gab', '0,17', '0,17']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,949 - WARNING - Не удалось распарсить строку таблицы: ['blīvskrūve, skew ring for G5/T5 Vossloh-Schwabe, Ražotāja nr.: 529836', '2,000', 'gab', '1,17', '2,34']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,949 - WARNING - Не удалось распарсить строку таблицы: ['BT50-001 sild.elements 350x350x2mm 230/115V 80W silikona', '3,000', 'gab', '24,02', '72,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['BT50-002 sild.elements 350x398x2mm 230/115Vac 80W silikona', '3,000', 'gab', '27,77', '83,31']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['BTH spiestā plate', '4,000', 'gab', '1,61', '6,44']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['C1350AB01 slēdzis (2xE/A 250V 16A sw/sw I/O) / C1350ABAAB', '1,000', 'gab', '4,19', '4,19']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['CO2 sensers/indikators ICB, non-dispersive infrared (NDIR),carbon dioxide (CO2),', 'L5,1 x W5,71 x,0 H010,', '4g acb', '70,00', '70,00']. Ошибка: could not convert string to float: '4g acb'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ["display LCD 5 inch 480x272 TFT module OPTL Touch Screen for MP4,GPS,5''Resi", 'stive,no con1n,e0c0t0(', 'agr apban,b', 'ez kon)14,96', '14,96']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['distancers M2.5 x L11.0mm SW5 L in.9.0mm/ex.8.0mm polyamide melns', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['distancers M3,2mm/ex.6.0mm x L15.0mm polyamide melns', '2,000', 'gab', '0,06', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,950 - WARNING - Не удалось распарсить строку таблицы: ['distancers M5 d=15mm h=1,2mm, plastik polyamide BN1075 Din 9021,Bossard', '10,000', 'gab', '0,02', '0,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,951 - WARNING - Не удалось распарсить строку таблицы: ['drošinatājs 3,15A stikla 5x20mm 250V medium time-lag, FSM03', '2,000', 'gab', '0,08', '0,16']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,951 - WARNING - Не удалось распарсить строку таблицы: ['DS18B20+ programmējamas chip digitāla thermometer', '8,000', 'gab', '1,05', '8,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,951 - WARNING - Не удалось распарсить строку таблицы: ['FC-10 ligzda 2,54mm 2x5 kont.plakan.kabelim, 61201023021 Würth Elektronik', '2,000', 'gab', '0,09', '0,18']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['ferrite 7427210 WE-flat, L8mm W33,5 H6,5', '2,000', 'gab', '0,69', '1,38']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['filtrs 2200/02 , 0,027um suction, 8mm HB, PTFE 0.027 um fitration ability', '2,000', 'gab', '2,16', '4,32']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ["fitting FTLLB230-6005, KH45500-34; straight UNF1/4''-28, 4550834", '2,000', 'gab', '0,23', '0,46']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['fitting;nut NN-1428, plastm.uzgrieznis 1/4-28 UNF melns nylon, NN-1428-BN, 25/ie', 'p,ILNP-14282-,0V0-W0', 'Ngab', '0,18', '0,36']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['fitting;straight, Luer Male - Lock to 200 Series Barb 4,8mm (3/16") ID, PP, Natural,', 'MTLL250-6020,050 0', 'gab', '0,39', '0,78']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 11.0x2.0mm NBR EU', '1,000', 'gab', '0,13', '0,13']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 6.0x2.0mm NBR EU', '2,000', 'gab', '0,13', '0,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,952 - WARNING - Не удалось распарсить строку таблицы: ['HYT 221 sensor humidity digital W/ Filter', '2,000', 'gab', '31,65', '63,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['kāja d.30mmxH18mm rubber; PSU20i, LMC-3000, feet with washer min.pas.5000g', 'ab 4,000', 'gab', '0,20', '0,80']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['Klemme 2,5 qmm/poliamid Kleinhuis (T100-30 C) /SH(80C)', '1,000', 'gab', '1,68', '1,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2211S-10G Board-To-Board connector,Vertical,10 Contacts,Header,2.5', '4mm,Throug1H,0o0le0', 'gab', '0,04', '0,04']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2213S-12G Board-To-Board,vertical,12 contacts,header2.54 mm,Throu', 'gHole 1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['magnēts NdFeB d.15x5(+/-0,1)mm, N50', '2,000', 'gab', '0,75', '1,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['magnēts Neodym 35 d. 5x5mm, ražotāja artikula Nr.NA35-2-005-3', '1,000', 'gab', '0,30', '0,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['paplāksne sp.15 M16 A2 ar gumiju / 6.7*16 A2; RS-60 (MRS60-46 R4)', '3,000', 'gab', '0,04', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['patrons G5 push-fit IP67 Vossloh, Ražotāja nr.: 534073', '2,000', 'gab', '1,53', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['PF0030/63 tīkla konnektors C14 (E) x 2 drošinatāja līdz 10A', '1,000', 'gab', '3,33', '3,33']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,953 - WARNING - Не удалось распарсить строку таблицы: ['power supply ECL25US12-S,AC/DC Enclosed (PSU), ITE, 1 Outputs, 25 W, 12 V,', '2.1 A /baroša1n,0a0s0 a', 'vgoatbs', '46,00', '46,00']. Ошибка: could not convert string to float: 'vgoatbs'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['profils silikona SBT-001 , VGP40HST, black, shore 40', '3,200', 'm', '3,56', '11,39']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt access port uzlīmes', '1,000', 'gab', '1,28', '1,28']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt Biosan R3 plastikāta uzlīmes', '1,000', 'gab', '9,39', '9,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt filtra uzlīme', '1,000', 'gab', '0,90', '0,90']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['SBTH spiestā plate', '1,000', 'gab', '0,65', '0,65']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['SF38 augsta ātruma diode 600V 3А 35ns DO27', '1,000', 'gab', '0,09', '0,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['spuldze TUV 6W G5 UV-C special baktericīda Philips, ražotāja nr. 928000704013', '1,000', 'gab', '3,68', '3,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['starplika silikona IP67 VS (Foot gasket )Vossloh-Schwabe, Ražotāja nr.: 504078', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.3,0 x ext.6 mm ; 25m (caurule)', '0,600', 'm', '1,72', '1,03']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.5,0 x ext.8,0 mm', '0,400', 'm', '2,40', '0,96']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ["štuceris 1/4a-6mm A107/5 (M1/4''x 6mm) (egle gotovaja det.->Nikiforovu)", '1,000', 'gab', '0,77', '0,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['TST 100/004/1, 230V 2*12V-2*4,16A transformators z ter.130C Indel', '1,000', 'gab', '24,87', '24,87']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.14mm² pelēks ferrule 26 AWG L 6/10mm, paka = 100 gab.art.459', '706, 96606561-,50 00', 'gab', '0,06', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.50mm² balts ferrule 20AWG L 6/12mm, art.966067-1', '30,000', 'gab', '0,08', '2,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['vadu turētājs M12DB. gland. IP68 melns. AG12-5(M12x1.5mm, raž.Haupa: 250080', '/250120) 3,000', 'gab', '0,21', '0,63']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['ventilators GF60151B9-1E00U-AE9 / MC001611, Axial Fan, 12 V, DC, 60 mm, 15 m', 'm, 10.6 cu.2ft,/0m0i0n', ',g 1a8b.02', 'm³/h, M2U5L,T6I8C', 'OMP 51,36']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['VM800C43A-N modulis EVAL FT800 withou 4,3 LCD development kit (plat.bez disp', 'leja) 1,000', 'gab', '27,11', '27,11']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,954 - WARNING - Не удалось распарсить строку таблицы: ['VX210DZ1JAXB procesvarsts 2 port', '1,000', 'gab', '20,05', '20,05']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:27,955 - WARNING - Не удалось распарсить строку таблицы: ['BR-067 R2 Uzgalis AiSi, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,31', '0,62']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,062 - WARNING - Не удалось распарсить строку таблицы: ['SBT-099 Uzgrieznis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-10-00 KR R3 durvis, Изготавливаемая поставщиком_1', '1,000', 'gab', '55,24', '55,24']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-101 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,42', '8,42']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-01 Siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,42', '8,42']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-02 Kreisais sāna siltumizolators, Исходная деталь (производство Биоса', 'н) 1,000', 'gab', '8,47', '8,47']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-01 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,67', '1,34']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-02 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,88', '1,76']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-104 R1 Uzgalis, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,77', '1,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-108 Leņķis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,43', '0,43']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-109 R1 Apakšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '7,21', '7,21']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-11-00 KR R2 Sildplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '9,09', '9,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-110 R1 Aimugures siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '5,03', '5,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,063 - WARNING - Не удалось распарсить строку таблицы: ['SBT-111 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '6,03', '6,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,064 - WARNING - Не удалось распарсить строку таблицы: ['SBT-112 R1 Paplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,54', '0,54']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,066 - WARNING - Не удалось распарсить строку таблицы: ['SBT-113 Paplāksne rokturam, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,16', '0,16']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,066 - WARNING - Не удалось распарсить строку таблицы: ['SBT-114 Izolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,60', '1,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-115 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,02', '1,02']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-116 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,39', '0,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-117 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,47', '0,47']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-12-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '9,84', '9,84']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-13-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '8,87', '8,87']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-14-00 KR Pamatne - pārklāta RAL9005s, Покрашенная деталь RAL9005s', '1,000', 'gab', '9,94', '9,94']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,067 - WARNING - Не удалось распарсить строку таблицы: ['SBT-211 vanna , Изготавливаемая поставщиком_1', '1,000', 'gab', '34,36', '34,36']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,068 - WARNING - Не удалось распарсить строку таблицы: ['SEM-6-15 R1 distancers , Изготавливаемая поставщиком_1', '4,000', 'gab', '0,03', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,068 - WARNING - Не удалось распарсить строку таблицы: ['WS-07-003-01 Plāksne , Исходная деталь (производство Биосан)', '6,000', 'gab', '0,99', '5,94']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,068 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Iekārtas montāža V.1', '1,000', 'gab', '185,14', '185,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,068 - WARNING - Не удалось распарсить строку таблицы: ['S-BT mitruma dēvēja montāža', '1,000', 'gab', '10,58', '10,58']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,068 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Vadu komplekts', '1,000', 'gab', '60,83', '60,83']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:22:29,085 - INFO - Отчет успешно создан: output\comparison_report_20250918_092229.pdf
+2025-09-18 09:23:13,652 - INFO - Обнаружен новый PDF: watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:23:19,318 - INFO - Обнаружен новый PDF: watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:23:58,705 - INFO - Остановка мониторинга...
+2025-09-18 09:23:58,728 - INFO - Мониторинг остановлен.
+2025-09-18 09:24:12,423 - INFO - Мониторинг директории: watch
+2025-09-18 09:24:12,423 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 09:24:12,460 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 09:24:17,221 - INFO - Обнаружен новый PDF: watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:24:19,226 - WARNING - Недостаточно файлов для сравнения (нужно как минимум 2).
+2025-09-18 09:24:21,856 - INFO - Обнаружен новый PDF: watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:24:23,859 - INFO - Сравнение файлов: NEW_Калькуляцияпродукции(подробно).pdf vs OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['2,4 ohm 1206 5% 0.250W SMD rezistors, RC1206JR-072R4L', '1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['balasts HF-M red 109 SH TL/PL-S 230-240V elektroniskā drosele TL/PL-S', '1,000', 'gab', '7,71', '7,71']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['Battery CR2032B lithium button cell (d.20xh.3.2mm 3V 230mAh 3g.)', '1,000', 'gab', '0,19', '0,19']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['blīvskrūve, skew ring for G5/T5 Vossloh-Schwabe, Ražotāja nr.: 529836', '2,000', 'gab', '1,17', '2,34']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['BT50-001 sild.elements 350x350x2mm 230/115V 80W silikona', '3,000', 'gab', '24,02', '72,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['BT50-002 sild.elements 350x398x2mm 230/115Vac 80W silikona', '3,000', 'gab', '27,77', '83,31']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['BTH spiestā plate', '4,000', 'gab', '1,61', '6,44']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['C1350AB01 slēdzis (2xE/A 250V 16A sw/sw I/O) / C1350ABAAB', '1,000', 'gab', '2,44', '2,44']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ['CO2 sensers/indikators ICB, non-dispersive infrared (NDIR),carbon dioxide (CO2),', 'L5,1 x W5,71 x,0 H010,', '4g acb', '70,00', '70,00']. Ошибка: could not convert string to float: '4g acb'
+2025-09-18 09:24:24,520 - WARNING - Не удалось распарсить строку таблицы: ["display LCD 5 inch 480x272 TFT module OPTL Touch Screen for MP4,GPS,5''Resi", 'stive,no con1n,e0c0t0(', 'agr apban,b', 'ez kon)16,51', '16,51']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:24:24,521 - WARNING - Не удалось распарсить строку таблицы: ['distancers M2.5 x L11.0mm SW5 L in.9.0mm/ex.8.0mm polyamide melns', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,521 - WARNING - Не удалось распарсить строку таблицы: ['distancers M3,2mm/ex.6.0mm x L15.0mm polyamide melns', '2,000', 'gab', '0,06', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,521 - WARNING - Не удалось распарсить строку таблицы: ['distancers M5 d=15mm h=1,2mm, plastik polyamide BN1075 Din 9021,Bossard', '10,000', 'gab', '0,02', '0,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,521 - WARNING - Не удалось распарсить строку таблицы: ['drošinatājs 3,15A stikla 5x20mm 250V medium time-lag, FSM03', '2,000', 'gab', '0,09', '0,18']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,521 - WARNING - Не удалось распарсить строку таблицы: ['DS18B20+ programmējamas chip digitāla thermometer', '8,000', 'gab', '1,05', '8,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,521 - WARNING - Не удалось распарсить строку таблицы: ['FC-10 ligzda 2,54mm 2x5 kont.plakan.kabelim, 61201023021 Würth Elektronik', '2,000', 'gab', '0,10', '0,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,522 - WARNING - Не удалось распарсить строку таблицы: ['ferrite 7427210 WE-flat, L8mm W33,5 H6,5', '2,000', 'gab', '0,69', '1,38']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,522 - WARNING - Не удалось распарсить строку таблицы: ['filtrs 2200/02 , 0,027um suction, 8mm HB, PTFE 0.027 um fitration ability', '2,000', 'gab', '2,05', '4,10']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,522 - WARNING - Не удалось распарсить строку таблицы: ["fitting FTLLB230-6005, KH45500-34; straight UNF1/4''-28, 4550834", '2,000', 'gab', '0,28', '0,56']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['fitting;nut NN-1428, plastm.uzgrieznis 1/4-28 UNF melns nylon, NN-1428-BN, 25/ie', 'p,ILNP-14282-,0V0-W0', 'Ngab', '0,18', '0,36']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['fitting;straight, Luer Male - Lock to 200 Series Barb 4,8mm (3/16") ID, PP, Natural,', 'MTLL250-6020,050 0', 'gab', '0,39', '0,78']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 11.0x2.0mm NBR EU', '1,000', 'gab', '0,13', '0,13']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 6.0x2.0mm NBR EU', '2,000', 'gab', '0,13', '0,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['HYT 221 sensor humidity digital W/ Filter', '2,000', 'gab', '31,65', '63,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['kāja d.30mmxH18mm rubber; PSU20i, LMC-3000, feet with washer min.pas.5000g', 'ab 4,000', 'gab', '0,20', '0,80']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['Klemme 2,5 qmm/poliamid Kleinhuis (T100-30 C) /SH(80C)', '1,000', 'gab', '1,68', '1,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2211S-10G Board-To-Board connector,Vertical,10 Contacts,Header,2.5', '4mm,Throug1H,0o0le0', 'gab', '0,04', '0,04']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,523 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2213S-12G Board-To-Board,vertical,12 contacts,header2.54 mm,Throu', 'gHole 1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['magnēts NdFeB d.15x5(+/-0,1)mm, N50', '2,000', 'gab', '0,65', '1,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['magnēts Neodym 35 d. 5x5mm, ražotāja artikula Nr.NA35-2-005-3', '1,000', 'gab', '0,26', '0,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['paplāksne sp.15 M16 A2 ar gumiju / 6.7*16 A2; RS-60 (MRS60-46 R4)', '3,000', 'gab', '0,04', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['patrons G5 push-fit IP67 Vossloh, Ražotāja nr.: 534073', '2,000', 'gab', '1,53', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['PF0030/63 tīkla konnektors C14 (E) x 2 drošinatāja līdz 10A', '1,000', 'gab', '6,54', '6,54']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['power supply ECL25US12-S,AC/DC Enclosed (PSU), ITE, 1 Outputs, 25 W, 12 V,', '2.1 A /baroša1n,0a0s0 a', 'vgoatbs', '46,00', '46,00']. Ошибка: could not convert string to float: 'vgoatbs'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['profils silikona SBT-001 , VGP40HST, black, shore 40', '3,200', 'm', '3,73', '11,94']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt access port uzlīmes', '1,000', 'gab', '1,28', '1,28']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt Biosan R3 plastikāta uzlīmes', '1,000', 'gab', '9,39', '9,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt filtra uzlīme', '1,000', 'gab', '0,90', '0,90']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['SBTH spiestā plate', '1,000', 'gab', '0,65', '0,65']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,524 - WARNING - Не удалось распарсить строку таблицы: ['SF38 augsta ātruma diode 600V 3А 35ns DO27', '1,000', 'gab', '0,09', '0,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['spuldze TUV 6W G5 UV-C special baktericīda Philips, ražotāja nr. 928000704013', '1,000', 'gab', '3,68', '3,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['starplika silikona IP67 VS (Foot gasket )Vossloh-Schwabe, Ražotāja nr.: 504078', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.3,0 x ext.6 mm ; 25m (caurule)', '0,600', 'm', '1,72', '1,03']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.5,0 x ext.8,0 mm', '0,400', 'm', '2,40', '0,96']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ["štuceris 1/4a-6mm A107/5 (M1/4''x 6mm) (egle gotovaja det.->Nikiforovu)", '1,000', 'gab', '0,77', '0,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['TST 100/004/1, 230V 2*12V-2*4,16A transformators z ter.130C Indel', '1,000', 'gab', '25,68', '25,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.14mm² pelēks ferrule 26 AWG L 6/10mm, paka = 100 gab.art.459', '706, 96606561-,50 00', 'gab', '0,06', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,525 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.50mm² balts ferrule 20AWG L 6/12mm, art.966067-1', '30,000', 'gab', '0,08', '2,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,526 - WARNING - Не удалось распарсить строку таблицы: ['vadu turētājs M12DB. gland. IP68 melns. AG12-5(M12x1.5mm, raž.Haupa: 250080', '/250120) 3,000', 'gab', '0,21', '0,63']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,526 - WARNING - Не удалось распарсить строку таблицы: ['ventilators GF60151B9-1E00U-AE9 / MC001611, Axial Fan, 12 V, DC, 60 mm, 15 m', 'm, 10.6 cu.2ft,/0m0i0n', ',g 1a8b.02', 'm³/h, M1U7L,T5I8C', 'OMP 35,16']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:24:24,526 - WARNING - Не удалось распарсить строку таблицы: ['VM800C43A-N modulis EVAL FT800 withou 4,3 LCD development kit (plat.bez disp', 'leja) 1,000', 'gab', '27,11', '27,11']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,526 - WARNING - Не удалось распарсить строку таблицы: ['VX210DZ1JAXB procesvarsts 2 port', '1,000', 'gab', '19,97', '19,97']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:24,526 - WARNING - Не удалось распарсить строку таблицы: ['BR-067 R2 Uzgalis AiSi, Исходная деталь (производство Биосан)', '2,000', 'gab', '2,57', '5,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-093 Uzgrieznis, Исходная деталь (производство Биосан)', '1,000', 'gab', '2,45', '2,45']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-099 Uzgrieznis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,99', '0,99']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-10-00 KR R3 durvis, Изготавливаемая поставщиком_1', '1,000', 'gab', '55,24', '55,24']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-101 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,41', '8,41']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-01 Siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,41', '8,41']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-02 Kreisais sāna siltumizolators, Исходная деталь (производство Биоса', 'н) 1,000', 'gab', '8,46', '8,46']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-01 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,66', '1,32']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-02 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,87', '1,74']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-104 R1 Uzgalis, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,77', '1,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-108 Leņķis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,65', '0,65']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,608 - WARNING - Не удалось распарсить строку таблицы: ['SBT-109 R1 Apakšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '7,21', '7,21']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,609 - WARNING - Не удалось распарсить строку таблицы: ['SBT-11-00 KR R2 Sildplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '7,98', '7,98']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,609 - WARNING - Не удалось распарсить строку таблицы: ['SBT-110 R1 Aimugures siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '5,03', '5,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,609 - WARNING - Не удалось распарсить строку таблицы: ['SBT-111 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '6,03', '6,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-112 R1 Paplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,13', '1,13']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-113 Paplāksne rokturam, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,16', '0,16']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-114 Izolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,59', '1,18']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-115 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,01', '1,01']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-116 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,39', '0,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-117 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,49', '0,49']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-12-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '11,26', '11,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-13-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '8,14', '8,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-14-00 KR Pamatne - pārklāta RAL9005s, Покрашенная деталь RAL9005s', '1,000', 'gab', '12,09', '12,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,612 - WARNING - Не удалось распарсить строку таблицы: ['SBT-211 vanna , Доработанная деталь (производство Биосан)', '1,000', 'gab', '31,33', '31,33']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,613 - WARNING - Не удалось распарсить строку таблицы: ['WS-07-003-01 Plāksne , Исходная деталь (производство Биосан)', '6,000', 'gab', '0,91', '5,46']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,613 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Iekārtas montāža V.1', '1,000', 'gab', '185,14', '185,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,613 - WARNING - Не удалось распарсить строку таблицы: ['S-BT mitruma dēvēja montāža', '1,000', 'gab', '10,58', '10,58']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:25,613 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Vadu komplekts', '1,000', 'gab', '60,83', '60,83']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['2,4 ohm 1206 5% 0.250W SMD rezistors, RC1206JR-072R4L', '1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['balasts HF-M red 109 SH TL/PL-S 230-240V elektroniskā drosele TL/PL-S', '1,000', 'gab', '7,71', '7,71']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['Battery CR2032B lithium button cell (d.20xh.3.2mm 3V 230mAh 3g.)', '1,000', 'gab', '0,17', '0,17']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['blīvskrūve, skew ring for G5/T5 Vossloh-Schwabe, Ražotāja nr.: 529836', '2,000', 'gab', '1,17', '2,34']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['BT50-001 sild.elements 350x350x2mm 230/115V 80W silikona', '3,000', 'gab', '24,02', '72,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['BT50-002 sild.elements 350x398x2mm 230/115Vac 80W silikona', '3,000', 'gab', '27,77', '83,31']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['BTH spiestā plate', '4,000', 'gab', '1,61', '6,44']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['C1350AB01 slēdzis (2xE/A 250V 16A sw/sw I/O) / C1350ABAAB', '1,000', 'gab', '4,19', '4,19']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['CO2 sensers/indikators ICB, non-dispersive infrared (NDIR),carbon dioxide (CO2),', 'L5,1 x W5,71 x,0 H010,', '4g acb', '70,00', '70,00']. Ошибка: could not convert string to float: '4g acb'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ["display LCD 5 inch 480x272 TFT module OPTL Touch Screen for MP4,GPS,5''Resi", 'stive,no con1n,e0c0t0(', 'agr apban,b', 'ez kon)14,96', '14,96']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:24:26,343 - WARNING - Не удалось распарсить строку таблицы: ['distancers M2.5 x L11.0mm SW5 L in.9.0mm/ex.8.0mm polyamide melns', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,344 - WARNING - Не удалось распарсить строку таблицы: ['distancers M3,2mm/ex.6.0mm x L15.0mm polyamide melns', '2,000', 'gab', '0,06', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,344 - WARNING - Не удалось распарсить строку таблицы: ['distancers M5 d=15mm h=1,2mm, plastik polyamide BN1075 Din 9021,Bossard', '10,000', 'gab', '0,02', '0,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,344 - WARNING - Не удалось распарсить строку таблицы: ['drošinatājs 3,15A stikla 5x20mm 250V medium time-lag, FSM03', '2,000', 'gab', '0,08', '0,16']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,344 - WARNING - Не удалось распарсить строку таблицы: ['DS18B20+ programmējamas chip digitāla thermometer', '8,000', 'gab', '1,05', '8,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,344 - WARNING - Не удалось распарсить строку таблицы: ['FC-10 ligzda 2,54mm 2x5 kont.plakan.kabelim, 61201023021 Würth Elektronik', '2,000', 'gab', '0,09', '0,18']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['ferrite 7427210 WE-flat, L8mm W33,5 H6,5', '2,000', 'gab', '0,69', '1,38']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['filtrs 2200/02 , 0,027um suction, 8mm HB, PTFE 0.027 um fitration ability', '2,000', 'gab', '2,16', '4,32']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ["fitting FTLLB230-6005, KH45500-34; straight UNF1/4''-28, 4550834", '2,000', 'gab', '0,23', '0,46']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['fitting;nut NN-1428, plastm.uzgrieznis 1/4-28 UNF melns nylon, NN-1428-BN, 25/ie', 'p,ILNP-14282-,0V0-W0', 'Ngab', '0,18', '0,36']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['fitting;straight, Luer Male - Lock to 200 Series Barb 4,8mm (3/16") ID, PP, Natural,', 'MTLL250-6020,050 0', 'gab', '0,39', '0,78']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 11.0x2.0mm NBR EU', '1,000', 'gab', '0,13', '0,13']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['gredzens gumija 6.0x2.0mm NBR EU', '2,000', 'gab', '0,13', '0,26']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['HYT 221 sensor humidity digital W/ Filter', '2,000', 'gab', '31,65', '63,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,345 - WARNING - Не удалось распарсить строку таблицы: ['kāja d.30mmxH18mm rubber; PSU20i, LMC-3000, feet with washer min.pas.5000g', 'ab 4,000', 'gab', '0,20', '0,80']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['Klemme 2,5 qmm/poliamid Kleinhuis (T100-30 C) /SH(80C)', '1,000', 'gab', '1,68', '1,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2211S-10G Board-To-Board connector,Vertical,10 Contacts,Header,2.5', '4mm,Throug1H,0o0le0', 'gab', '0,04', '0,04']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['konnektors 2213S-12G Board-To-Board,vertical,12 contacts,header2.54 mm,Throu', 'gHole 1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['magnēts NdFeB d.15x5(+/-0,1)mm, N50', '2,000', 'gab', '0,75', '1,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['magnēts Neodym 35 d. 5x5mm, ražotāja artikula Nr.NA35-2-005-3', '1,000', 'gab', '0,30', '0,30']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['paplāksne sp.15 M16 A2 ar gumiju / 6.7*16 A2; RS-60 (MRS60-46 R4)', '3,000', 'gab', '0,04', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['patrons G5 push-fit IP67 Vossloh, Ražotāja nr.: 534073', '2,000', 'gab', '1,53', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['PF0030/63 tīkla konnektors C14 (E) x 2 drošinatāja līdz 10A', '1,000', 'gab', '3,33', '3,33']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['power supply ECL25US12-S,AC/DC Enclosed (PSU), ITE, 1 Outputs, 25 W, 12 V,', '2.1 A /baroša1n,0a0s0 a', 'vgoatbs', '46,00', '46,00']. Ошибка: could not convert string to float: 'vgoatbs'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['profils silikona SBT-001 , VGP40HST, black, shore 40', '3,200', 'm', '3,56', '11,39']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:24:26,346 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt access port uzlīmes', '1,000', 'gab', '1,28', '1,28']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt Biosan R3 plastikāta uzlīmes', '1,000', 'gab', '9,39', '9,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['S-Bt filtra uzlīme', '1,000', 'gab', '0,90', '0,90']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['SBTH spiestā plate', '1,000', 'gab', '0,65', '0,65']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['SF38 augsta ātruma diode 600V 3А 35ns DO27', '1,000', 'gab', '0,09', '0,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['spuldze TUV 6W G5 UV-C special baktericīda Philips, ražotāja nr. 928000704013', '1,000', 'gab', '3,68', '3,68']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['starplika silikona IP67 VS (Foot gasket )Vossloh-Schwabe, Ražotāja nr.: 504078', '2,000', 'gab', '0,25', '0,50']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,347 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.3,0 x ext.6 mm ; 25m (caurule)', '0,600', 'm', '1,72', '1,03']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:24:26,348 - WARNING - Не удалось распарсить строку таблицы: ['šļūtene silikona D.int.5,0 x ext.8,0 mm', '0,400', 'm', '2,40', '0,96']. Ошибка: could not convert string to float: 'm'
+2025-09-18 09:24:26,348 - WARNING - Не удалось распарсить строку таблицы: ["štuceris 1/4a-6mm A107/5 (M1/4''x 6mm) (egle gotovaja det.->Nikiforovu)", '1,000', 'gab', '0,77', '0,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,348 - WARNING - Не удалось распарсить строку таблицы: ['TST 100/004/1, 230V 2*12V-2*4,16A transformators z ter.130C Indel', '1,000', 'gab', '24,87', '24,87']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,348 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.14mm² pelēks ferrule 26 AWG L 6/10mm, paka = 100 gab.art.459', '706, 96606561-,50 00', 'gab', '0,06', '3,06']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,348 - WARNING - Не удалось распарсить строку таблицы: ['uzgalis vadam 0.50mm² balts ferrule 20AWG L 6/12mm, art.966067-1', '30,000', 'gab', '0,08', '2,40']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,349 - WARNING - Не удалось распарсить строку таблицы: ['vadu turētājs M12DB. gland. IP68 melns. AG12-5(M12x1.5mm, raž.Haupa: 250080', '/250120) 3,000', 'gab', '0,21', '0,63']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,349 - WARNING - Не удалось распарсить строку таблицы: ['ventilators GF60151B9-1E00U-AE9 / MC001611, Axial Fan, 12 V, DC, 60 mm, 15 m', 'm, 10.6 cu.2ft,/0m0i0n', ',g 1a8b.02', 'm³/h, M2U5L,T6I8C', 'OMP 51,36']. Ошибка: could not convert string to float: '.'
+2025-09-18 09:24:26,349 - WARNING - Не удалось распарсить строку таблицы: ['VM800C43A-N modulis EVAL FT800 withou 4,3 LCD development kit (plat.bez disp', 'leja) 1,000', 'gab', '27,11', '27,11']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,349 - WARNING - Не удалось распарсить строку таблицы: ['VX210DZ1JAXB procesvarsts 2 port', '1,000', 'gab', '20,05', '20,05']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:26,349 - WARNING - Не удалось распарсить строку таблицы: ['BR-067 R2 Uzgalis AiSi, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,31', '0,62']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,565 - WARNING - Не удалось распарсить строку таблицы: ['SBT-099 Uzgrieznis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,03', '0,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-10-00 KR R3 durvis, Изготавливаемая поставщиком_1', '1,000', 'gab', '55,24', '55,24']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-101 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,42', '8,42']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-01 Siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '8,42', '8,42']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-102-02 Kreisais sāna siltumizolators, Исходная деталь (производство Биоса', 'н) 1,000', 'gab', '8,47', '8,47']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-01 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,67', '1,34']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-103-02 Siltumizolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,88', '1,76']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-104 R1 Uzgalis, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,77', '1,77']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,566 - WARNING - Не удалось распарсить строку таблицы: ['SBT-108 Leņķis, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,43', '0,43']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,567 - WARNING - Не удалось распарсить строку таблицы: ['SBT-109 R1 Apakšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '7,21', '7,21']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,567 - WARNING - Не удалось распарсить строку таблицы: ['SBT-11-00 KR R2 Sildplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '9,09', '9,09']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,567 - WARNING - Не удалось распарсить строку таблицы: ['SBT-110 R1 Aimugures siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '5,03', '5,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,567 - WARNING - Не удалось распарсить строку таблицы: ['SBT-111 R1 Augšas siltumizolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '6,03', '6,03']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,567 - WARNING - Не удалось распарсить строку таблицы: ['SBT-112 R1 Paplāksne, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,54', '0,54']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-113 Paplāksne rokturam, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,16', '0,16']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-114 Izolators, Исходная деталь (производство Биосан)', '2,000', 'gab', '0,60', '1,20']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-115 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '1,02', '1,02']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-116 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,39', '0,39']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-117 Izolators, Исходная деталь (производство Биосан)', '1,000', 'gab', '0,47', '0,47']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-12-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '9,84', '9,84']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-13-00 KR R2 Sildplāksne , Исходная деталь (производство Биосан)', '1,000', 'gab', '8,87', '8,87']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-14-00 KR Pamatne - pārklāta RAL9005s, Покрашенная деталь RAL9005s', '1,000', 'gab', '9,94', '9,94']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SBT-211 vanna , Изготавливаемая поставщиком_1', '1,000', 'gab', '34,36', '34,36']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['SEM-6-15 R1 distancers , Изготавливаемая поставщиком_1', '4,000', 'gab', '0,03', '0,12']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['WS-07-003-01 Plāksne , Исходная деталь (производство Биосан)', '6,000', 'gab', '0,99', '5,94']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Iekārtas montāža V.1', '1,000', 'gab', '185,14', '185,14']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['S-BT mitruma dēvēja montāža', '1,000', 'gab', '10,58', '10,58']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,570 - WARNING - Не удалось распарсить строку таблицы: ['S-BT Vadu komplekts', '1,000', 'gab', '60,83', '60,83']. Ошибка: could not convert string to float: 'gab'
+2025-09-18 09:24:27,586 - INFO - Отчет успешно создан: output\comparison_report_20250918_092427.pdf
+2025-09-18 09:27:15,410 - INFO - Остановка мониторинга...
+2025-09-18 09:27:15,429 - INFO - Мониторинг остановлен.
+2025-09-18 09:29:19,324 - INFO - Мониторинг директории: watch
+2025-09-18 09:29:19,324 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 09:29:19,769 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 09:29:19,773 - INFO - Мониторинг запущен. Нажмите Ctrl+C для остановки.
+2025-09-18 09:29:50,181 - INFO - Обнаружен новый PDF: watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:29:52,182 - WARNING - Недостаточно файлов для сравнения (нужно как минимум 2).
+2025-09-18 09:29:53,482 - INFO - Обнаружен новый PDF: watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:29:55,484 - INFO - Сравнение файлов: NEW_Калькуляцияпродукции(подробно).pdf vs OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:29:57,318 - INFO - Извлечено 85 позиций из watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:29:59,250 - INFO - Извлечено 85 позиций из watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:29:59,312 - INFO - PDF отчёт создан: output\comparison_report_20250918_092959.pdf
+2025-09-18 09:29:59,312 - INFO - Отчёт готов: output\comparison_report_20250918_092959.pdf
+2025-09-18 09:30:43,917 - INFO - Остановка мониторинга...
+2025-09-18 09:30:43,918 - INFO - Мониторинг остановлен.
+2025-09-18 09:48:54,183 - INFO - Мониторинг директории: watch
+2025-09-18 09:48:54,184 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 09:48:54,605 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 09:48:54,608 - INFO - Мониторинг запущен. Нажмите Ctrl+C для остановки.
+2025-09-18 09:49:35,159 - INFO - Остановка мониторинга...
+2025-09-18 09:49:35,183 - INFO - Мониторинг остановлен.
+2025-09-18 09:49:44,287 - INFO - Мониторинг директории: watch
+2025-09-18 09:49:44,287 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 09:49:44,768 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 09:49:44,772 - INFO - Мониторинг запущен. Нажмите Ctrl+C для остановки.
+2025-09-18 09:50:01,869 - INFO - Обнаружен новый PDF: watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:50:03,870 - WARNING - Недостаточно файлов для сравнения (нужно ≥ 2).
+2025-09-18 09:50:07,135 - INFO - Обнаружен новый PDF: watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:50:09,138 - INFO - Сравниваем: watch\NEW_Калькуляцияпродукции(подробно).pdf  VS  watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:50:10,278 - INFO - Извлечено 154 позиций из watch\NEW_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:50:11,322 - INFO - Извлечено 154 позиций из watch\OLD_Калькуляцияпродукции(подробно).pdf
+2025-09-18 09:50:11,421 - INFO - PDF отчёт создан: output\comparison_report_20250918_095011.pdf
+2025-09-18 09:50:11,421 - INFO - Отчёт готов: output\comparison_report_20250918_095011.pdf
+2025-09-18 09:56:07,044 - INFO - Остановка мониторинга...
+2025-09-18 09:56:07,045 - INFO - Мониторинг остановлен.
+2025-09-18 09:56:35,012 - INFO - Мониторинг директории для XLSX файлов: watch
+2025-09-18 09:56:35,013 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 09:56:35,361 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 09:56:35,365 - INFO - Мониторинг XLSX файлов запущен. Нажмите Ctrl+C для остановки.
+2025-09-18 09:56:44,066 - INFO - Обнаружен новый XLSX: watch\NEW_Калькуляция продукции (подробно).xlsx
+2025-09-18 09:56:46,068 - WARNING - Недостаточно файлов для сравнения (нужно ≥ 2).
+2025-09-18 09:56:47,727 - INFO - Обнаружен новый XLSX: watch\OLD_Калькуляция продукции (подробно).xlsx
+2025-09-18 09:56:49,728 - INFO - Сравниваем: NEW_Калькуляция продукции (подробно).xlsx VS OLD_Калькуляция продукции (подробно).xlsx
+2025-09-18 09:56:51,597 - INFO - Парсинг листа: TDSheet
+2025-09-18 09:56:51,599 - INFO - Найдена строка заголовков таблицы: 14
+2025-09-18 09:56:51,605 - INFO - Извлечено 141 позиций из watch\NEW_Калькуляция продукции (подробно).xlsx
+2025-09-18 09:56:53,502 - INFO - Парсинг листа: TDSheet
+2025-09-18 09:56:53,503 - INFO - Найдена строка заголовков таблицы: 14
+2025-09-18 09:56:53,510 - INFO - Извлечено 142 позиций из watch\OLD_Калькуляция продукции (подробно).xlsx
+2025-09-18 09:56:53,597 - INFO - PDF отчёт создан: output\comparison_report_20250918_095653.pdf
+2025-09-18 09:56:53,597 - INFO - Отчёт готов: output\comparison_report_20250918_095653.pdf
+2025-09-18 10:21:05,446 - INFO - Остановка мониторинга...
+2025-09-18 10:21:05,447 - INFO - Мониторинг остановлен.
+2025-09-18 12:09:17,984 - INFO - Мониторинг директории для XLSX файлов: watch
+2025-09-18 12:09:17,985 - INFO - Отчеты будут сохраняться в: output
+2025-09-18 12:09:18,649 - INFO - Шрифт 'DejaVu Sans' зарегистрирован: X:\sravnenije\.venv\Lib\site-packages\matplotlib\mpl-data\fonts\ttf\DejaVuSans.ttf
+2025-09-18 12:09:18,653 - INFO - Мониторинг XLSX файлов запущен. Нажмите Ctrl+C для остановки.
+2025-09-18 12:09:46,517 - INFO - Обнаружен новый XLSX: watch\OLD_V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:09:48,518 - INFO - Сравниваем: OLD_V-1 plus MSV-3500 V-32 WB-4MS.xlsx VS NEW V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:09:50,771 - INFO - Парсинг листа: TDSheet
+2025-09-18 12:09:50,775 - INFO - Найдена строка заголовков таблицы: 14
+2025-09-18 12:09:50,788 - INFO - Извлечено 137 позиций из watch\OLD_V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:09:53,644 - INFO - Парсинг листа: TDSheet
+2025-09-18 12:09:53,646 - INFO - Найдена строка заголовков таблицы: 14
+2025-09-18 12:09:53,661 - INFO - Извлечено 136 позиций из watch\NEW V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:09:53,809 - INFO - PDF отчёт создан: output\comparison_report_20250918_120953.pdf
+2025-09-18 12:09:53,809 - INFO - Отчёт готов: output\comparison_report_20250918_120953.pdf
+2025-09-18 12:09:53,809 - INFO - Обнаружен новый XLSX: watch\NEW V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:09:55,811 - INFO - Сравниваем: OLD_V-1 plus MSV-3500 V-32 WB-4MS.xlsx VS NEW V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:09:58,149 - INFO - Парсинг листа: TDSheet
+2025-09-18 12:09:58,152 - INFO - Найдена строка заголовков таблицы: 14
+2025-09-18 12:09:58,161 - INFO - Извлечено 137 позиций из watch\OLD_V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:10:00,304 - INFO - Парсинг листа: TDSheet
+2025-09-18 12:10:00,306 - INFO - Найдена строка заголовков таблицы: 14
+2025-09-18 12:10:00,317 - INFO - Извлечено 136 позиций из watch\NEW V-1 plus MSV-3500 V-32 WB-4MS.xlsx
+2025-09-18 12:10:00,442 - INFO - PDF отчёт создан: output\comparison_report_20250918_121000.pdf
+2025-09-18 12:10:00,442 - INFO - Отчёт готов: output\comparison_report_20250918_121000.pdf
+2025-09-18 12:11:12,588 - INFO - Остановка мониторинга...
+2025-09-18 12:11:12,610 - INFO - Мониторинг остановлен.
